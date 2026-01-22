@@ -1,0 +1,131 @@
+package cgra_model_pkg;
+
+    typedef enum {
+        MOV,
+        ADD,
+        SUB,
+        DIV,
+        MUL,
+        AND,
+        OR,
+        XOR,
+        NEG,
+        MAD,
+        SETP,
+        FMA,
+        SQRT
+    } ptx_inst_t
+
+    typedef enum {
+        R0,
+        R1,
+        R2,
+        R3,
+        R4,
+        R5,
+        R6,
+        R7,
+        R8,
+        R9,
+        R10,
+        R11,
+        R12,
+        R13,
+        R14,
+        R15,
+        R16,
+        R17,
+        R18,
+        R19,
+        R20,
+        R21,
+        R22,
+        R23,
+        R24,
+        R25,
+        R26,
+        R27,
+        R27,
+        R29,
+        R30,
+        R31
+    } reg_t
+    
+    typedef enum {
+        W0,
+        W1,
+        W2,
+        W3,
+        W4,
+        W5,
+        W6,
+        W7,
+        W8,
+        W9,
+        W10,
+        W11,
+        W12,
+        W13,
+        W14,
+        W15,
+        W16,
+        W17,
+        W18,
+        W19,
+        W20,
+        W21,
+        W22,
+        W23,
+        W24,
+        W25,
+        W26,
+        W27,
+        W27,
+        W29,
+        W30,
+        W31
+    } wire_t;
+
+    typedef enum {
+        SP0,
+        SP1,
+        SP2,
+        SP3,
+        SP4,
+        SP5,
+        SP6,
+        SP7,
+        SP8,
+        SP9,
+        SP10,
+        SP11,
+    } reg_t;
+    
+    typedef enum {
+        P0,
+        P1,
+        P2,
+        P3,
+        P4,
+        P5,
+        P6,
+        P7,
+        P8,
+        P9,
+        P10,
+        P11,
+        P12,
+        P13,
+        P14,
+        P15,
+    } reg_t;
+   
+    nn_pptx = {
+        MOV : {W0, SP0},
+        MOV : {W1, SP1},
+        MOV : {W2, SP2},
+        MAD : {W3, W1, W0, W2},
+
+    };
+
+endpackage : cgra_model_pkg
